@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Skill(run)",
+      "Skill(run:*)",
+      "Bash(npx --no-install playwright --version)",
+      "Bash(node \"C:/Users/lenovo/AppData/Local/Temp/claude/d--Parth-workspace-New-folder-pro/3e9e958f-cf79-42bb-b625-cbd720d85016/scratchpad/verify.mjs\")",
+      "Bash(cp \"C:/Users/lenovo/AppData/Local/Temp/claude/d--Parth-workspace-New-folder-pro/3e9e958f-cf79-42bb-b625-cbd720d85016/scratchpad/verify.mjs\" \"d:/Parth_workspace/New folder/pro/verify.mjs\")",
+      "Bash(node verify.mjs)",
+      "Bash(cat /tmp/vite-dev.log | tail -60)",
+      "Read(//tmp/**)"
+    ]
+  }
+}
