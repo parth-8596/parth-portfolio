@@ -4,6 +4,8 @@ import SectionHeading from "@/components/ui/SectionHeading";
 import TiltCard from "@/components/ui/TiltCard";
 import { projects } from "@/data/content";
 
+const hasUrl = (url?: string) => !!url && url.trim() !== "" && url.trim() !== "#";
+
 const gradients = [
   "from-accent/30 via-accent-2/20 to-transparent",
   "from-accent-2/30 via-accent/20 to-transparent",
@@ -66,29 +68,45 @@ export default function Projects() {
                   ))}
                 </div>
 
-                <div className="mt-8 flex flex-wrap gap-3">
-                  <a
-                    href={project.demo}
-                    data-cursor="pointer"
-                    className="inline-flex items-center gap-1.5 rounded-full bg-gradient-to-r from-accent to-accent-2 px-5 py-2.5 text-sm font-medium text-bg transition-transform hover:scale-105"
-                  >
-                    Live Demo <FiArrowUpRight />
-                  </a>
-                  <a
-                    href={project.github}
-                    data-cursor="pointer"
-                    className="inline-flex items-center gap-1.5 rounded-full border border-white/15 px-5 py-2.5 text-sm font-medium transition-colors hover:border-white/40"
-                  >
-                    <FiGithub /> Code
-                  </a>
-                  <a
-                    href={project.caseStudy}
-                    data-cursor="pointer"
-                    className="inline-flex items-center gap-1.5 rounded-full border border-white/15 px-5 py-2.5 text-sm font-medium transition-colors hover:border-white/40"
-                  >
-                    <FiFileText /> Case Study
-                  </a>
-                </div>
+                {(hasUrl(project.demo) ||
+                  hasUrl(project.github) ||
+                  hasUrl(project.caseStudy)) && (
+                  <div className="mt-8 flex flex-wrap gap-3">
+                    {hasUrl(project.demo) && (
+                      <a
+                        href={project.demo}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        data-cursor="pointer"
+                        className="inline-flex items-center gap-1.5 rounded-full bg-gradient-to-r from-accent to-accent-2 px-5 py-2.5 text-sm font-medium text-bg transition-transform hover:scale-105"
+                      >
+                        Live Demo <FiArrowUpRight />
+                      </a>
+                    )}
+                    {hasUrl(project.github) && (
+                      <a
+                        href={project.github}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        data-cursor="pointer"
+                        className="inline-flex items-center gap-1.5 rounded-full border border-white/15 px-5 py-2.5 text-sm font-medium transition-colors hover:border-white/40"
+                      >
+                        <FiGithub /> Code
+                      </a>
+                    )}
+                    {hasUrl(project.caseStudy) && (
+                      <a
+                        href={project.caseStudy}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        data-cursor="pointer"
+                        className="inline-flex items-center gap-1.5 rounded-full border border-white/15 px-5 py-2.5 text-sm font-medium transition-colors hover:border-white/40"
+                      >
+                        <FiFileText /> Case Study
+                      </a>
+                    )}
+                  </div>
+                )}
                 </div>
               </TiltCard>
             </motion.div>
