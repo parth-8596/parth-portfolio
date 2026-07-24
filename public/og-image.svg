@@ -1,0 +1,50 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#050505"/>
+      <stop offset="1" stop-color="#0a0f14"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00f5ff"/>
+      <stop offset="1" stop-color="#7c5cff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.8" cy="0.2" r="0.7">
+      <stop offset="0" stop-color="#00f5ff" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#00f5ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+
+  <!-- dotted grid -->
+  <g fill="#ffffff" opacity="0.05">
+    <circle cx="80" cy="80" r="2"/><circle cx="160" cy="80" r="2"/><circle cx="240" cy="80" r="2"/>
+    <circle cx="80" cy="160" r="2"/><circle cx="160" cy="160" r="2"/><circle cx="240" cy="160" r="2"/>
+    <circle cx="1120" cy="470" r="2"/><circle cx="1040" cy="470" r="2"/><circle cx="1120" cy="550" r="2"/>
+  </g>
+
+  <!-- eyebrow -->
+  <text x="90" y="230" font-family="Inter, Arial, sans-serif" font-size="24" letter-spacing="6" fill="#00f5ff" font-weight="600">AI SOLUTIONS ENGINEER</text>
+
+  <!-- name -->
+  <text x="86" y="330" font-family="Inter, Arial, sans-serif" font-size="96" fill="#ffffff" font-weight="800">Parth Patel</text>
+
+  <!-- handle -->
+  <text x="90" y="392" font-family="Inter, Arial, sans-serif" font-size="34" fill="#8a94a6" font-weight="500">@parth8596</text>
+
+  <!-- tagline -->
+  <text x="90" y="470" font-family="Inter, Arial, sans-serif" font-size="30" fill="#c7ccd6" font-weight="400">Building Intelligent Software, AI Automation</text>
+  <text x="90" y="512" font-family="Inter, Arial, sans-serif" font-size="30" fill="#c7ccd6" font-weight="400">&amp; Enterprise Applications</text>
+
+  <!-- accent bar -->
+  <rect x="90" y="540" width="220" height="6" rx="3" fill="url(#accent)"/>
+
+  <!-- url -->
+  <text x="90" y="590" font-family="Inter, Arial, sans-serif" font-size="24" fill="#5b6472" font-weight="500">parthpatel.pages.dev</text>
+
+  <!-- decorative ring -->
+  <circle cx="1000" cy="200" r="140" stroke="url(#accent)" stroke-width="2" opacity="0.5" fill="none"/>
+  <circle cx="1000" cy="200" r="95" stroke="url(#accent)" stroke-width="1.5" opacity="0.35" fill="none"/>
+  <circle cx="1000" cy="200" r="14" fill="url(#accent)"/>
+</svg>
