@@ -6,5 +6,9 @@
     </linearGradient>
   </defs>
   <rect width="64" height="64" rx="16" fill="#050505" />
-  <circle cx="32" cy="32" r="16" fill="url(#g)" />
+  <!-- Letter "P" monogram -->
+  <path
+    d="M22 15h13.5c7.2 0 12.5 4.7 12.5 11.4S42.7 37.8 35.5 37.8H30V49h-8V15zm8 7.2v8.6h4.8c2.9 0 4.8-1.7 4.8-4.3s-1.9-4.3-4.8-4.3H30z"
+    fill="url(#g)"
+  />
 </svg>
